@@ -1,0 +1,54 @@
+# ===== Unity 官方 .gitignore（覆盖 Unity 2020/2021/2022）=====
+# 用法：复制到 Unity 工程根目录（和 Assets、ProjectSettings 同级），改名为 .gitignore
+# 注意：Windows 资源管理器里改名为 ".gitignore" 需要在文件名后加一个点，或用命令行
+
+# --- Unity 自动生成的目录（不需要提交，打开工程时自动重建）---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# --- IDE 自动生成的工程文件（Unity 会重新生成）---
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db
+
+# --- 打包产物（不要进仓库）---
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+sysinfo.txt
+*.stackdump
+
+# --- 已知的自动生成文件 ---
+/[Aa]ssets/[Aa]ssetStoreTools*
+/[Aa]ssets/[Pp]lugins/[Ee]ditor/JetBrains*
+
+# ===== 下面这些绝对不能忽略 =====
+# Assets/ 里的所有内容，包括每个文件的 .meta —— 少了 meta，场景里的引用会全部断掉
+# ProjectSettings/ —— 包含场景列表、物理设置、输入设置，必须提交
+# Packages/ 里的 manifest.json —— 依赖清单，必须提交
